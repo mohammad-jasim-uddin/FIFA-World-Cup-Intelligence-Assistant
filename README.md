@@ -8,13 +8,22 @@ A complete Retrieval-Augmented Generation project covering the men's FIFA World 
 - LLM-powered Q&A using OpenAI or local fallback retrieval.
 - Streamlit dashboard with tournament comparison.
 - Approximate project budget.
+- World Cup Winners
+- Golden Ball Winners
+- Golden Glove Winners
+- Top Goal Scorers
+- Tournament Comparisons
+- LLM-powered Question Answering
+- ChromaDB Vector Database
+- Streamlit Dashboard
 
-## System Architecture
-
-![FIFA World Cup Architecture](docs/fifa_worldcup_rag_architecture.png)
-
-![FIFA World Cup Architecture](docs/architecture.png)
-
+## Technology Stack
+- Python
+- LangChain
+- OpenAI GPT
+- ChromaDB
+- Streamlit
+- Pandas
 
 # How to run in VS Code or PyCharm (Install and Run)
 
@@ -60,6 +69,18 @@ python -m unittest discover -s tests
 python -m pip install --upgrade pip setuptools wheel
 python -m pip install --only-binary=:all: bcrypt
 ```
+#**Example Questions**
+```bash
+⚽ Who won the 1998 FIFA World Cup?
+⚽ Compare Brazil and Germany across World Cup history.
+⚽ Who was the top scorer in 2002?
+⚽ Which nation has won the most World Cups?
+```
+## System Architecture
+
+![FIFA World Cup Architecture](docs/fifa_worldcup_rag_architecture.png)
+
+![FIFA World Cup Architecture](docs/architecture.png)
 
 ## Version 2.0
 2026 results and awards sourced from FIFA (URLs in CSV). Historical rows are inherited and have not been independently reverified. Pre-1982 player estimates are labelled; pre-1994 goalkeeper awards are unavailable. Shared top scorers are not necessarily official Golden Boot winners.
@@ -67,3 +88,9 @@ python -m pip install --only-binary=:all: bcrypt
 Windows PowerShell: `py -3.11 -m venv .venv`, `.venv\Scripts\Activate.ps1`, `pip install -r requirements.txt`, `Copy-Item .env.example .env`. Run from the project root. First semantic search requires internet to download the embedding model. An OpenAI key is optional for evidence-only mode. Do not commit .env or chroma_db.
 
 Run tests: `python -m unittest discover -s tests`.
+
+## Future Enhancements
+- FIFA Women's World Cup
+- FIFA Club World Cup
+- Live football statistics
+- Multi-agent architecture
