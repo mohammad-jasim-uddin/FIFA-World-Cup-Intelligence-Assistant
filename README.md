@@ -13,7 +13,7 @@ A complete Retrieval-Augmented Generation project covering the men's FIFA World 
 
 ![FIFA World Cup Architecture](docs/fifa_worldcup_rag_architecture.png)
 
-docs/architecture.png
+![FIFA World Cup Architecture](docs/architecture.png)
 
 
 # How to run in VS Code or PyCharm (Install and Run)
