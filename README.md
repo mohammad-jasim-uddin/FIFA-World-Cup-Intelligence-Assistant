@@ -94,3 +94,6 @@ Run tests: `python -m unittest discover -s tests`.
 - FIFA Club World Cup
 - Live football statistics
 - Multi-agent architecture
+
+# MIT License
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
