@@ -82,6 +82,12 @@ python -m pip install --only-binary=:all: bcrypt
 
 ![FIFA World Cup Architecture](docs/architecture.png)
 
+## Live Demo button to GitHub
+
+[![Live Demo](https://img.shields.io/badge/Streamlit-Live_Demo-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)]([https://telcogpt-5g-network-copilot-hvp2zxwt8wpg4pykrm7wdf.streamlit.app/](https://fifa-world-cup-intelligence-assistant-izpnvu3fzrb45dl9wkchcy.streamlit.app/)
+
+#https://fifa-world-cup-intelligence-assistant-izpnvu3fzrb45dl9wkchcy.streamlit.app/
+
 ## Version 2.0
 2026 results and awards sourced from FIFA (URLs in CSV). Historical rows are inherited and have not been independently reverified. Pre-1982 player estimates are labelled; pre-1994 goalkeeper awards are unavailable. Shared top scorers are not necessarily official Golden Boot winners.
 
