@@ -120,7 +120,7 @@ Python | OpenAI | ChromaDB | Sentence Transformers | Streamlit | Pandas | Plotly
 This project demonstrates my practical skills in Generative AI, RAG architecture, vector database engineering, data analytics and LLM application development.
 
 GitHub portfolio:
-https://github.com/mohammad-jasim-uddin
+(https://github.com/mohammad-jasim-uddin/FIFA-World-Cup-Intelligence-Assistant)
 
 I welcome feedback, collaboration and opportunities in AI Engineering, Generative AI and Data Science.
 
