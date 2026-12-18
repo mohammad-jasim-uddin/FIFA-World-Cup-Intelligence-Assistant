@@ -1,37 +1,50 @@
+
 [build-system]
 requires = ["setuptools>=68"]
 build-backend = "setuptools.build_meta"
 
 [project]
 name = "fifa-world-cup-rag"
-version = "2.0.0"
+version = "2.0.1"
 description = "FIFA World Cup historical analytics and retrieval-augmented generation assistant"
 readme = "README.md"
+requires-python = ">=3.11,<3.12"
 
 authors = [
     { name = "Mohammad Jasim Uddin" }
 ]
 
-
-[project]
-requires-python = ">=3.11,<3.12"
+keywords = [
+    "fifa",
+    "world-cup",
+    "rag",
+    "llm",
+    "langchain",
+    "chromadb",
+    "streamlit",
+    "artificial-intelligence",
+    "sports-analytics"
+]
 
 dependencies = [
-    "altair==5.5.0",
     "streamlit==1.41.1",
     "pandas==2.2.3",
+    "numpy==1.26.4",
+    "pyarrow==18.1.0",
+    "altair==5.5.0",
     "plotly==5.24.1",
     "chromadb==0.5.23",
     "sentence-transformers==3.3.1",
     "langchain==0.3.13",
     "langchain-community==0.3.13",
     "langchain-openai==0.2.14",
-    "pyarrow==18.1.0",
-    "python-dotenv==1.0.1",
-    "pydantic==2.10.4",
     "openai>=1.58,<2",
-    "numpy==2.0.0",
+    "python-dotenv==1.0.1",
+    "pydantic==2.10.4"
 ]
+
+[project.urls]
+Repository = "https://github.com/mohammad-jasim-uddin/fifa-world-cup-intelligence-assistant"
 
 [project.optional-dependencies]
 dev = [
@@ -50,5 +63,5 @@ testpaths = ["tests"]
 pythonpath = ["."]
 
 [tool.ruff]
-target-version = "py310"
+target-version = "py311"
 line-length = 100
