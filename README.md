@@ -84,7 +84,7 @@ python -m pip install --only-binary=:all: bcrypt
 
 ## Live Demo button to GitHub
 
-[![Live Demo](https://img.shields.io/badge/Streamlit-Live_Demo-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)]([https://telcogpt-5g-network-copilot-hvp2zxwt8wpg4pykrm7wdf.streamlit.app/](https://fifa-world-cup-intelligence-assistant-izpnvu3fzrb45dl9wkchcy.streamlit.app/)
+[![Live Demo](https://img.shields.io/badge/Streamlit-Live_Demo-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://fifa-world-cup-intelligence-assistant-izpnvu3fzrb45dl9wkchcy.streamlit.app/)
 
 #https://fifa-world-cup-intelligence-assistant-izpnvu3fzrb45dl9wkchcy.streamlit.app/
 
