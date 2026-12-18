@@ -30,7 +30,7 @@ st.set_page_config(
 # Application header
 # --------------------------------------------------
 
-st.title("🏆 FIFA World Cup RAG Assistant: 1930–2026")
+st.title("FIFA World Cup RAG Assistant: 1930–2026")
 
 st.caption(
     "Ask questions, compare tournaments, and explore "
