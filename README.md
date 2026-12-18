@@ -95,6 +95,38 @@ Windows PowerShell: `py -3.11 -m venv .venv`, `.venv\Scripts\Activate.ps1`, `pip
 
 Run tests: `python -m unittest discover -s tests`.
 
+#**#LinkedIn post**
+
+Project Upgrade: FIFA World Cup Intelligence Assistant v2.0 | 1930–2026 ⚽
+
+I'm excited to share the latest version of my AI-powered football intelligence project, integrating Retrieval-Augmented Generation (RAG), Large Language Models and Vector Database technology.
+
+The upgraded application covers 96 years of FIFA World Cup history across all 23 tournaments, including the 2026 World Cup.
+
+**Key features:**
+
+🏆 Historical World Cup winners and runners-up
+⚽ Golden Ball, Golden Glove and top scorer records
+🤖 LLM-powered conversational assistant
+🔍 Hybrid retrieval and semantic search
+📊 Interactive tournament comparison dashboard
+🗄️ Persistent ChromaDB vector database
+🧪 Automated data validation tests
+
+**Technology stack:**
+
+Python | OpenAI | ChromaDB | Sentence Transformers | Streamlit | Pandas | Plotly
+
+This project demonstrates my practical skills in Generative AI, RAG architecture, vector database engineering, data analytics and LLM application development.
+
+GitHub portfolio:
+https://github.com/mohammad-jasim-uddin
+
+I welcome feedback, collaboration and opportunities in AI Engineering, Generative AI and Data Science.
+
+#GenerativeAI #ArtificialIntelligence #RAG #LLM #Python #ChromaDB #Streamlit #DataScience #AIEngineering #FIFAWorldCup2026 #SportsAnalytics #LondonTech
+
+
 ## Future Enhancements
 - FIFA Women's World Cup
 - FIFA Club World Cup
